@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+ <!-- 1. PAGE SETUP: metadata, stylesheet and JavaScript -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="See and manage saved London attractions." name="description"/>
+  <meta content="#174e48" name="theme-color"/>
+  <meta content="website" property="og:type"/>
+  <meta content="My Places | Discover London" property="og:title"/>
+  <meta content="See and manage saved London attractions." property="og:description"/>
+  <title>
+   My Places | Discover London
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+  <script defer="True" src="../js/photos.js">
+  </script>
+  <script defer="" src="../js/script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <!-- 2. HEADER: logo, main navigation and attraction dropdown -->
+  <header class="site-header">
+   <div class="container header-inner">
+    <a aria-label="Discover London home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      L
+     </span>
+     <span class="brand-name">
+      DISCOVER LONDON
+      <small>
+       YOUR CITY, YOUR WAY
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="attractions.html">
+      Attractions
+     </a>
+     <a aria-current="page" href="favourites.html">
+      My Places
+      <span class="count-badge" data-favourites-count="">
+       0
+      </span>
+     </a>
+     <a href="about.html">
+      About London
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+    <div class="dropdown-wrap">
+     <label for="attraction-jump">
+      Choose attraction
+     </label>
+     <select class="attraction-select" data-attraction-select="" id="attraction-jump">
+      <option value="">
+       Choose an attraction...
+      </option>
+      <option value="big-ben.html">
+       Big Ben
+      </option>
+      <option value="tower-of-london.html">
+       Tower of London
+      </option>
+      <option value="buckingham-palace.html">
+       Buckingham Palace
+      </option>
+      <option value="london-eye.html">
+       London Eye
+      </option>
+      <option value="british-museum.html">
+       British Museum
+      </option>
+      <option value="hyde-park.html">
+       Hyde Park
+      </option>
+     </select>
+    </div>
+   </div>
+  </header>
+  <!-- 3. MAIN CONTENT: page-specific information -->
+  <main id="main">
+   <section class="page-banner">
+    <div class="container">
+     <span class="eyebrow">
+      Your personal shortlist
+     </span>
+     <h1>
+      My Places
+     </h1>
+     <p>
+      Save attractions you like and return to this list whenever you want. Your selections are stored in this browser.
+     </p>
+    </div>
+   </section>
+   <section class="section section-light">
+    <div class="container">
+     <!-- Section title and introduction -->
+     <div class="section-heading">
+      <div>
+       <h2>
+        Your favourite attractions
+       </h2>
+       <p class="results-note">
+        <span data-favourites-count="">
+         0
+        </span>
+        saved attractions
+       </p>
+      </div>
+      <a class="secondary-link" href="attractions.html">
+       Explore all attractions →
+      </a>
+     </div>
+     <!-- Attraction cards displayed using CSS Grid -->
+     <div class="attractions-grid" data-favourites-list="">
+     </div>
+     <div class="empty-state" data-favourites-empty="">
+      <h3>
+       No places saved yet
+      </h3>
+      <p>
+       Choose the heart on an attraction to add it to your list.
+      </p>
+      <a class="primary-link" href="attractions.html">
+       Find places to save →
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- 4. FOOTER: useful links and photo credits -->
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 Discover London · Student city guide project
+    </p>
+    <p>
+     <a href="about.html">
+      About the city
+     </a>
+     ·
+     <a href="contact.html">
+      Contact
+     </a>
+     ·
+     <a href="attractions.html">
+      All attractions
+     </a>
+     ·
+     <a href="photo-credits.html">
+      Photo credits
+     </a>
+    </p>
+   </div>
+  </footer>
+  <div aria-live="polite" class="sr-only" id="favourites-announcement" role="status">
+  </div>
+ </body>
+</html>

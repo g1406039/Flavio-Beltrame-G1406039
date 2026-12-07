@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+ <!-- 1. PAGE SETUP: metadata, stylesheet and JavaScript -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Discover remarkable collections showing human history across the world." name="description"/>
+  <meta content="#174e48" name="theme-color"/>
+  <meta content="website" property="og:type"/>
+  <meta content="British Museum | Discover London" property="og:title"/>
+  <meta content="Discover remarkable collections showing human history across the world." property="og:description"/>
+  <title>
+   British Museum | Discover London
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+  <script defer="True" src="../js/photos.js">
+  </script>
+  <script defer="" src="../js/script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <!-- 2. HEADER: logo, main navigation and attraction dropdown -->
+  <header class="site-header">
+   <div class="container header-inner">
+    <a aria-label="Discover London home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      L
+     </span>
+     <span class="brand-name">
+      DISCOVER LONDON
+      <small>
+       YOUR CITY, YOUR WAY
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="main-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="attractions.html">
+      Attractions
+     </a>
+     <a href="favourites.html">
+      My Places
+      <span class="count-badge" data-favourites-count="">
+       0
+      </span>
+     </a>
+     <a href="about.html">
+      About London
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+    <div class="dropdown-wrap">
+     <label for="attraction-jump">
+      Choose attraction
+     </label>
+     <select class="attraction-select" data-attraction-select="" id="attraction-jump">
+      <option value="">
+       Choose an attraction...
+      </option>
+      <option value="big-ben.html">
+       Big Ben
+      </option>
+      <option value="tower-of-london.html">
+       Tower of London
+      </option>
+      <option value="buckingham-palace.html">
+       Buckingham Palace
+      </option>
+      <option value="london-eye.html">
+       London Eye
+      </option>
+      <option value="british-museum.html">
+       British Museum
+      </option>
+      <option value="hyde-park.html">
+       Hyde Park
+      </option>
+     </select>
+    </div>
+   </div>
+  </header>
+  <!-- 3. MAIN CONTENT: page-specific information -->
+  <main id="main">
+   <div class="container breadcrumbs">
+    <a href="index.html">
+     Home
+    </a>
+    <span aria-hidden="true">
+     /
+    </span>
+    <a href="attractions.html">
+     Attractions
+    </a>
+    <span aria-hidden="true">
+     /
+    </span>
+    British Museum
+   </div>
+   <section class="detail-hero">
+    <div class="container">
+     <div class="detail-heading">
+      <span class="eyebrow">
+       Museum · Bloomsbury
+      </span>
+      <h1>
+       British Museum
+      </h1>
+      <p class="detail-lede">
+       A major museum bringing together objects and stories from many cultures.
+      </p>
+      <button aria-pressed="false" class="favourite-button prominent" data-favourite="british-museum" type="button">
+       ♡ Add to favourites
+      </button>
+     </div>
+     <!-- Photo gallery: main image and two supporting images -->
+     <div aria-label="Photographs for British Museum" class="detail-media">
+      <div class="photo-frame detail-main-photo" data-alt="Columned entrance to the British Museum" data-photo="../media/images/british-museum.jpg">
+       <div class="placeholder">
+        <span aria-hidden="true" class="placeholder-icon">
+         ▧
+        </span>
+        <strong>
+         Photo unavailable
+        </strong>
+        <small>
+         Add a local photo or check your connection.
+        </small>
+       </div>
+      </div>
+      <div class="detail-side-media">
+       <div class="photo-frame detail-side-photo" data-alt="Interior of the British Museum Great Court" data-photo="../media/images/british-museum-2.jpg">
+        <div class="placeholder">
+         <span aria-hidden="true" class="placeholder-icon">
+          ▧
+         </span>
+         <strong>
+          Photo unavailable
+         </strong>
+         <small>
+          Add a local photo or check your connection.
+         </small>
+        </div>
+       </div>
+       <div class="photo-frame detail-side-photo" data-alt="King Edward VII galleries and exterior of the British Museum" data-photo="../media/images/british-museum-3.jpg">
+        <div class="placeholder">
+         <span aria-hidden="true" class="placeholder-icon">
+          ▧
+         </span>
+         <strong>
+          Photo unavailable
+         </strong>
+         <small>
+          Add a local photo or check your connection.
+         </small>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Attraction information and visitor tips -->
+   <section class="container info-grid">
+    <article>
+     <span class="eyebrow">
+      Get to know this place
+     </span>
+     <h2>
+      Why visit?
+     </h2>
+     <p>
+      The British Museum in Bloomsbury houses collections that explore human history, art and culture across thousands of years. Its galleries include objects from many parts of the world.
+     </p>
+     <p>
+      The museum's central Great Court is a memorable architectural space, and the location is convenient for exploring nearby streets, bookshops and cafés.
+     </p>
+     <!-- Expandable visitor tips -->
+     <div class="tips-block">
+      <button aria-controls="tips-british-museum" aria-expanded="false" class="tips-toggle" data-tips-toggle="" type="button">
+       Show visitor tips
+       <span aria-hidden="true">
+        ＋
+       </span>
+      </button>
+      <div class="tips-content" hidden="" id="tips-british-museum">
+       <h3>
+        Visitor tips
+       </h3>
+       <ul>
+        <li>
+         Choose a few galleries in advance if you have limited time.
+        </li>
+        <li>
+         Check the museum website for temporary exhibitions and entry details.
+        </li>
+        <li>
+         Keep some time to enjoy the Great Court.
+        </li>
+       </ul>
+      </div>
+     </div>
+    </article>
+    <aside class="fact-panel">
+     <h3>
+      Quick facts
+     </h3>
+     <ul class="fact-list">
+      <li>
+       <b>
+        Area
+       </b>
+       <span>
+        Bloomsbury
+       </span>
+      </li>
+      <li>
+       <b>
+        Known for
+       </b>
+       <span>
+        Historical and cultural collections
+       </span>
+      </li>
+      <li>
+       <b>
+        Nearby
+       </b>
+       <span>
+        Russell Square and Tottenham Court Road
+       </span>
+      </li>
+     </ul>
+     <p class="fact-disclaimer">
+      For current prices and opening times, check the attraction’s official website before travelling.
+     </p>
+    </aside>
+   </section>
+   <div class="container back-row">
+    <a class="primary-link" href="attractions.html">
+     <span aria-hidden="true">
+      ←
+     </span>
+     All six attractions
+    </a>
+    <a class="secondary-link" href="favourites.html">
+     My saved places
+    </a>
+   </div>
+  </main>
+  <!-- 4. FOOTER: useful links and photo credits -->
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 Discover London · Student city guide project
+    </p>
+    <p>
+     <a href="about.html">
+      About the city
+     </a>
+     ·
+     <a href="contact.html">
+      Contact
+     </a>
+     ·
+     <a href="attractions.html">
+      All attractions
+     </a>
+     ·
+     <a href="photo-credits.html">
+      Photo credits
+     </a>
+    </p>
+   </div>
+  </footer>
+  <div aria-live="polite" class="sr-only" id="favourites-announcement" role="status">
+  </div>
+ </body>
+</html>
